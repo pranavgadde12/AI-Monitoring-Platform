@@ -1,0 +1,27 @@
+name: AI Ops Copilot
+version: '1.0.0'
+description: 'AI-powered monitoring and debugging platform for DevOps teams'
+
+author: 'Your Name'
+license: MIT
+
+keywords:
+  - AI
+  - DevOps
+  - Log Analysis
+  - Monitoring
+  - Claude LLM
+  - Full Stack
+  - Production Ready
+
+topics:
+  - artificial-intelligence
+  - devops
+  - monitoring
+  - log-analysis
+  - rest-api
+  - fastapi
+  - nextjs
+  - react
+  - postgresql
+  - docker
