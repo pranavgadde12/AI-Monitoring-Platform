@@ -4,13 +4,13 @@ AI-powered monitoring and debugging platform for DevOps teams. Analyze logs, det
 
 ## Features
 
-✅ **AI-Powered Log Analysis** - Automatic error categorization and root cause detection  
-✅ **Real-Time Chat Interface** - Ask questions about your logs and metrics  
-✅ **Comprehensive Dashboard** - Monitor system health, errors, and incidents  
-✅ **Metrics Tracking** - Visualize latency, throughput, and error rates  
-✅ **Incident Detection** - Automatic anomaly detection and alerts  
-✅ **Observability Layer** - Request tracing and performance monitoring  
-✅ **Production Ready** - Scalable architecture with Docker deployment  
+**AI-Powered Log Analysis** - Automatic error categorization and root cause detection  
+**Real-Time Chat Interface** - Ask questions about your logs and metrics  
+**Comprehensive Dashboard** - Monitor system health, errors, and incidents  
+**Metrics Tracking** - Visualize latency, throughput, and error rates  
+**Incident Detection** - Automatic anomaly detection and alerts  
+**Observability Layer** - Request tracing and performance monitoring  
+**Production Ready** - Scalable architecture with Docker deployment  
 
 ## Technology Stack
 
